@@ -11,3 +11,5 @@ hello line 3
 hello line 4
 
 After new feature 2
+
+hello
